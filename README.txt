@@ -1,0 +1,1 @@
+Re-ID Home Screen app. Contains app code only, no patient data. Host these 5 files (index.html, sw.js, manifest.webmanifest, icon-180.png, icon-512.png) on any HTTPS static host, open in Safari, Share > Add to Home Screen.
